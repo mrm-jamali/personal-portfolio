@@ -38,7 +38,7 @@ export default function Slider({ lang }: { lang: Lang }) {
               >
                 <div>
                   <span className="grad-text text-6xl font-extrabold">
-                    0{k + 1}
+                   {k + 1}
                   </span>
                   <h3 className="mt-2 text-3xl font-extrabold text-white">
                     {p.name}

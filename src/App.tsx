@@ -96,10 +96,24 @@ export default function App() {
 
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled ? 'glass py-3' : 'py-6'}`}>
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6">
-          <a href="#top" className="grad-text text-2xl font-extrabold">MJ</a>
+         <a href="https://www.linkedin.com/in/maryam-jamalii/" className="flex items-center">
+  <img
+    src="public/mj-logo-badge.svg"
+    alt="MJ Logo"
+    className="h-10 w-10 object-contain"
+  />
+</a>
           <nav className="hidden gap-8 md:flex">
-            {t.nav.map((n, k) => <a key={n} href={`#${ids[k]}`} className="relative text-sm font-medium text-slate-300 transition hover:text-gold-300 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-gold-400 after:transition-all hover:after:w-full">{n}</a>)}
-          </nav>
+  {t.nav.map((n, k) => (
+    <a
+      key={n}
+      href={`#${ids[k]}`}
+      className="relative text-base font-semibold text-amber-300 transition-colors duration-300 hover:text-amber-100 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-amber-300 after:transition-all hover:after:w-full"
+    >
+      {n}
+    </a>
+  ))}
+</nav>
           <button onClick={() => setLang(lang === 'en' ? 'fa' : 'en')} className="btn btn-ghost !px-4 !py-1.5 text-sm">{t.other}</button>
         </div>
       </header>
@@ -119,10 +133,33 @@ export default function App() {
     className="absolute bottom-0 right-[-5%] h-80 w-80 animate-float-slow rounded-full bg-gold-500/25 blur-3xl"
   />
 
-  <div
-    aria-hidden="true"
-    className="absolute right-[12%] top-1/4 hidden h-48 w-48 animate-spin-slow rounded-full border border-dashed border-violet-400/40 md:block"
-  />
+ <div
+  aria-hidden="true"
+  className="pointer-events-none absolute inset-0 overflow-hidden"
+>
+  {Array.from({ length: 80 }, (_, i) =>  {
+    const size = 2 + (i % 5);
+    const left = (i * 47.31) % 100;
+    const top = (i * 73.17) % 100;
+    const duration = 8 + (i % 12);
+    const delay = -(i % 15);
+
+    return (
+      <span
+        key={i}
+        className="hero-particle absolute rounded-full"
+        style={{
+          width: `${size}px`,
+          height: `${size}px`,
+          left: `${left}%`,
+          top: `${top}%`,
+          animationDuration: `${duration}s`,
+          animationDelay: `${delay}s`,
+        }}
+      />
+    );
+  })}
+</div>
 
   <div className="mx-auto grid w-full max-w-6xl items-center gap-12 pt-24 md:grid-cols-2">
 
@@ -145,11 +182,15 @@ export default function App() {
         </p>
       </Reveal>
 
-      <Reveal delay={360}>
-        <p className="mt-6 max-w-xl text-lg leading-9 text-slate-300">
-          {t.tag}
-        </p>
-      </Reveal>
+    <Reveal delay={360}>
+  <p
+    className={`mt-6 max-w-2xl text-xl font-semibold leading-9 tracking-wide text-amber-300 drop-shadow-[0_0_12px_rgba(251,191,36,0.3)] ${
+      lang === "en" ? "font-['Space_Grotesk']" : "font-['Vazirmatn']"
+    }`}
+  >
+    {t.tag}
+  </p>
+</Reveal>
 
       <Reveal delay={480}>
       
