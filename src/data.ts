@@ -65,7 +65,7 @@ export const projects: Project[] = [
   },
   {
     name: "Crypto-App",
-    stack: ["React", "REST API" ,"" ,"State Management" , "Recharts"],
+    stack: ["React", "REST API" ,"State Management" , "Recharts"],
     live: "https://mrm-jamali.github.io/my-graphql-project/",
     repo: "https://github.com/mrm-jamali/Crypto-App",
     hue: "from-purple-600 to-amber-400",
@@ -120,8 +120,8 @@ export const projects: Project[] = [
     repo: "https://github.com/mrm-jamali/calculator-app",
     hue: "from-purple-600 to-amber-400",
       image: "projects/Calculator.png",
-    en: "Designed and developed a website for users to share and explore personal stories in English.",
-    fa: "طراحی و توسعه یک وب سایت مدرن  برای اشتراک گذاری داستان کاربران",
+    en: "An iPhone-inspired calculator with standard operations and a history feature to review or delete recent calculations. Built with HTML, CSS, and JavaScript.",
+    fa: "ماشین‌حسابی با طراحی الهام‌گرفته از آیفون، همراه با عملیات محاسباتی استاندارد و قابلیت مشاهده و حذف تاریخچه محاسبات؛ توسعه‌یافته با HTML، CSS و JavaScript.",
   },
 ];
 
