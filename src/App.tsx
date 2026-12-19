@@ -98,7 +98,7 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6">
          <a href="https://www.linkedin.com/in/maryam-jamalii/" className="flex items-center">
   <img
-    src="public/mj-logo-badge.svg"
+    src="/mj-logo-badge.svg"
     alt="MJ Logo"
     className="h-10 w-10 object-contain"
   />
